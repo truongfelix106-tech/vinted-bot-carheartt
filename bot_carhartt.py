@@ -239,7 +239,8 @@ def run():
                     continue
                 if not is_carhartt(item):
                     continue
-                price = float(item.get("price") or 0)
+                price_raw = item.get("price") or {}
+price = float(price_raw["amount"]) if isinstance(price_raw, dict) else float(price_raw or 0)
                 if price <= 0 or price > MAX_PRICE_GBP:
                     continue
 
