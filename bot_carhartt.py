@@ -170,7 +170,8 @@ def is_carhartt(item: dict) -> bool:
 #  DISCORD NOTIFICATION
 # ─────────────────────────────────────────────
 def send_discord(item: dict, label: str, profit: dict):
-    price = float(item.get("price") or 0)
+    price_raw = item.get("price") or {}
+    price = float(price_raw["amount"]) if isinstance(price_raw, dict) else float(price_raw or 0)
     title = item.get("title", "Unknown")
     url   = item.get("url") or f"https://{DOMAIN}/items/{item.get('id')}"
     photo = ""
