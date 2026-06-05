@@ -32,7 +32,7 @@ init(autoreset=True)
 # ─────────────────────────────────────────────
 #  CONFIG
 # ─────────────────────────────────────────────
-DISCORD_WEBHOOK = "YOUR_DISCORD_WEBHOOK_URL_HERE"
+DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1512490388961755256/CMNDZHx0x-gOoDK8ogcYHELr8zMPIZiB96XhmUGcYfqJH-vzlX-7qFhZUD0N9ZUA_kgW"
 POLL_INTERVAL   = 12
 MAX_PRICE_GBP   = 20.00
 DOMAIN          = "www.vinted.co.uk"
